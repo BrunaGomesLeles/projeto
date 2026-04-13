@@ -1,0 +1,199 @@
+/* main ajustado pro header */
+main {
+  margin-top: 40px; /* espaço do topo pra não colar no header */
+}
+
+/* container dos dois cards */
+.avaliacao-container {
+  display: flex;
+  gap: 25px;
+  width: 100%;
+}
+
+/* cards */
+.avaliacao-box,
+.comentarios-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+
+  padding: 25px;
+  border-radius: 20px;
+
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(10px); /* efeito de desfoque atrás do card */
+
+  border: 1px solid rgba(212,175,55,0.2);
+  transition: 0.3s; /* animação ao hover */
+}
+
+/* igualar altura */
+.avaliacao-box,
+.comentarios-box {
+  min-height: 520px; /* altura igual pros dois cards */
+}
+
+/* hover */
+.avaliacao-box:hover,
+.comentarios-box:hover {
+  transform: translateY(-5px); /* animação ao passar o mouse */
+}
+
+/* titulos */
+.avaliacao-box h4,
+.comentarios-box h4 {
+  text-align: center;
+  color: #d4af37;
+  margin-bottom: 5px;
+}
+
+.subtexto {
+  text-align: center;
+  color: #aaa;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* inputs */
+form input,
+form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1px solid rgba(212,175,55,0.3);
+  background: rgba(0,0,0,0.5);
+  color: #fff;
+  box-sizing: border-box;
+}
+
+/* textarea */
+form textarea {
+  min-height: 120px;
+  resize: none; /* não deixa redimensionar */
+
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+form label {
+  color: #d4af37;
+  font-size: 13px;
+}
+
+/* estrelas */
+#estrelas {
+  display: flex;
+  gap: 8px;
+}
+
+#estrelas span {
+  font-size: 28px;
+  cursor: pointer;
+  color: #666; /* cor padrão das estrelas */
+}
+
+#estrelas span:hover {
+  transform: scale(1.2); /* animação ao passar o mouse */
+}
+
+/* botões */
+form button {
+  all: unset; /* remove estilo padrão do botão */
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: bold;
+  text-align: center;
+  transition: 0.3s;
+}
+
+form button[type="submit"] {
+  background: #d4af37;
+  color: black;
+}
+
+form button[type="submit"]:hover {
+  background: #f5d76e;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(212,175,55,0.5);
+}
+
+#limpar {
+  background: transparent;
+  border: 1px solid #d4af37;
+  color: #d4af37;
+}
+
+#limpar:hover {
+  background: #d4af37;
+  color: black;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(212,175,55,0.5);
+}
+
+/* lista pra ocupar espaço restante */
+.lista-avaliacoes {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  flex: 1; /* ocupa todo espaço disponível */
+}
+
+/* card comentário */
+.avaliacao-item {
+  padding: 15px;
+  border-radius: 15px;
+
+  background: rgba(20,20,20,0.6);
+  border: 1px solid rgba(212,175,55,0.2);
+
+  transition: 0.3s;
+}
+
+.avaliacao-item:hover {
+  transform: translateY(-3px);
+}
+
+/* nome */
+.avaliacao-item h4 {
+  margin: 0;
+  color: #d4af37;
+  font-size: 14px;
+}
+
+/* estrelas */
+.avaliacao-item .estrelas {
+  color: inherit;
+  margin: 5px 0;
+  font-size: 13px;
+}
+
+/* texto */
+.avaliacao-item p {
+  color: #ccc;
+  font-size: 13px;
+}
+
+/* scroll */
+.comentarios-box {
+  overflow-y: auto; /* permite rolagem quando ultrapassar o tamanho */
+}
+
+/* responsivo */
+@media (max-width: 900px) {
+  .avaliacao-container {
+    flex-direction: column; /* empilha os cards em telas menores */
+  }
+}

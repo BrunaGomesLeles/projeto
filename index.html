@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="index.css"> <!-- CSS geral do site -->
+  <link rel="stylesheet" href="coment.css"> <!-- CSS específico da página de avaliações -->
+  <title>Sala 42</title>
+</head>
+
+<body>
+
+<header class="header">
+  <!-- Menu superior -->
+  <div class="left">
+    <a href="index.html">Home</a>
+  </div>
+
+  <div class="ticket">
+    <img src="img/logo-ticket.png">
+  </div>
+
+  <div class="right">
+    <span>🔍︎</span>
+  </div>
+</header>
+
+<main>
+
+<!-- populares -->
+<section class="box">
+  <h3>POPULARES ESTA SEMANA</h3>
+
+  <div class="poster">
+
+    <!-- HAIL MARY -->
+    <div class="card-film">
+      <a href="coment.html?filme=hail-mary">
+        <span class="nota">⭐ 4.3</span>
+        <img src="img/hail mary.webp">
+        <div class="info-card">
+          <span>FICÇÃO CIENTÍFICA</span>
+          <p>2026 • 2h 37m</p>
+        </div>
+      </a>
+
+      <button class="play-card" onclick="abrirTrailer('44FQc8r_8QE')">▶</button>
+    </div>
+
+    <!-- MARIO GALAXY -->
+    <div class="card-film">
+      <a href="coment.html?filme=mario-galaxy">
+        <span class="nota">⭐ 3.0</span>
+        <img src="img/super mario galaxy.jpg">
+        <div class="info-card">
+          <span>AVENTURA</span>
+          <p>2026 • 1h 39m</p>
+        </div>
+      </a>
+
+      <button class="play-card" onclick="abrirTrailer('BYy278lrtNA')">▶</button>
+    </div>
+
+    <!-- HAMNET -->
+    <div class="card-film">
+      <a href="coment.html?filme=hamnet">
+        <span class="nota">⭐ 4.2</span>
+        <img src="img/hamnet.jpg">
+        <div class="info-card">
+          <span>DRAMA</span>
+          <p>2025 • 2h 5m</p>
+        </div>
+      </a>
+
+      <button class="play-card" onclick="abrirTrailer('VSgmc5CqdC0')">▶</button>
+    </div>
+
+    <!-- FRANKENSTEIN -->
+    <div class="card-film">
+      <a href="coment.html?filme=frankenstein">
+        <span class="nota">⭐ 3.8</span>
+        <img src="img/frankenstein.jpg">
+        <div class="info-card">
+          <span>FICÇÃO CIENTÍFICA</span>
+          <p>2025 • 2h 30m</p>
+        </div>
+      </a>
+
+      <button class="play-card" onclick="abrirTrailer('IZ4qobQAto8')">▶</button>
+    </div>
+
+    <!-- DRAMA -->
+    <div class="card-film">
+      <a href="coment.html?filme=drama">
+        <span class="nota">⭐ 3.8</span>
+        <img src="img/drama.jpg">
+        <div class="info-card">
+          <span>ROMANCE</span>
+          <p>2026 • 1h 45m</p>
+        </div>
+      </a>
+
+      <button class="play-card" onclick="abrirTrailer('vU1Tpl3kVdA')">▶</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- recomendados -->
+<section class="box">
+  <h3>RECOMENDADOS</h3>
+
+  <!-- LABIRINTO DO FAUNO -->
+  <div class="destaque">
+    <div class="poster-destaque">
+      <img src="img/o labirinto do fauno.webp" alt="Fauno">
+      <!-- botão para abrir trailer -->
+      <button class="play" onclick="abrirTrailer('jVZRnnVSQ8k')">▶</button>
+    </div>
+
+    <div class="info">
+      <span class="categoria">FANTASIA • GUERRA</span>
+      <h2>O LABIRINTO DO FAUNO</h2>
+      <p class="detalhes">2006 • 1h 59m • Direção: Guillermo del Toro</p>
+
+      <p>Na Espanha de 1944, a jovem Ofélia é levada ao posto militar de seu sádico padrasto, o Capitão Vidal, que caça rebeldes após a Guerra Civil. Em meio à violência real, ela descobre um labirinto e um Fauno, que revela que ela é uma princesa perdida. Para recuperar seu trono, Ofélia precisa completar três provas perigosas, fundindo o horror da guerra com uma fantasia sombria que culmina em um sacrifício final.</p>
+
+      <div class="botoes">
+        <a href="coment.html?filme=fauno" class="prim">Avaliar</a>
+      </div>
+    </div>
+
+    <div class="nota-box">
+      ⭐ 4.2
+      <p>105.886 avaliações</p>
+    </div>
+  </div>
+
+  <!-- INTERSTELLAR -->
+  <div class="destaque">
+    <div class="poster-destaque">
+      <img src="img/interstellar.png" alt="Interstellar">
+      <button class="play" onclick="abrirTrailer('i6avfCqKcQo')">▶</button>
+    </div>
+
+    <div class="info">
+      <span class="categoria">FICÇÃO CIENTÍFICA • AVENTURA</span>
+      <h2>INTERSTELLAR</h2>
+      <p class="detalhes">2014 • 2h 49m • Direção: Christopher Nolan</p>
+
+      <p>Em um futuro onde a Terra está morrendo, o ex-piloto Cooper lidera uma missão da NASA através de um buraco de minhoca em busca de um novo lar para a humanidade. Enquanto explora planetas distantes, ele enfrenta a dilatação do tempo, vendo seus filhos envelhecerem décadas enquanto para ele passam apenas horas. O filme une física teórica e drama emocional, focando no sacrifício de um pai para salvar o futuro de sua família.</p>
+
+      <div class="botoes">
+        <a href="coment.html?filme=interstellar" class="prim">Avaliar</a>
+      </div>
+    </div>
+
+    <div class="nota-box">
+      ⭐ 4.4
+      <p>855.330 avaliações</p>
+    </div>
+  </div>
+
+  <!-- NADA DE NOVO NO FRONT -->
+  <div class="destaque">
+    <div class="poster-destaque">
+      <img src="img/nada de novo no front.png" alt="Front">
+      <button class="play" onclick="abrirTrailer('vwbySrsD7RU')">▶</button>
+    </div>
+
+    <div class="info">
+      <span class="categoria">GUERRA • AÇÃO</span>
+      <h2>NADA DE NOVO NO FRONT</h2>
+      <p class="detalhes">2022 • 2h 27m • Direção: Edward Berger</p>
+
+      <p>O adolescente Paul é convocado para atuar na linha de frente da Primeira Guerra Mundial. O jovem começa seu serviço militar de forma idealista e entusiasmada, mas logo é confrontado pela dura realidade do combate.</p>
+
+      <div class="botoes">
+        <a href="coment.html?filme=front" class="prim">Avaliar</a>
+      </div>
+    </div>
+
+    <div class="nota-box">
+      ⭐ 4.1
+      <p>186.040 avaliações</p>
+    </div>
+  </div>
+
+  <!-- BASTARDOS INGLÓRIOS -->
+  <div class="destaque">
+    <div class="poster-destaque">
+      <img src="img/bastardos inglórios.png" alt="Bastardos">
+      <button class="play" onclick="abrirTrailer('w1O5LThfp7w')">▶</button>
+    </div>
+
+    <div class="info">
+      <span class="categoria">GUERRA • AÇÃO</span>
+      <h2>BASTARDOS INGLÓRIOS</h2>
+      <p class="detalhes">2009 • 2h 33m • Direção: Quentin Tarantino</p>
+
+      <p>Durante a Segunda Guerra Mundial, na França, judeus americanos espalham o terror entre o terceiro Reich. Ao mesmo tempo, Shosanna, uma judia que fugiu dos nazistas, planeja vingança quando um evento em seu cinema reunirá os líderes do partido.</p>
+
+      <div class="botoes">
+        <a href="coment.html?filme=bastardos" class="prim">Avaliar</a>
+      </div>
+    </div>
+
+    <div class="nota-box">
+      ⭐ 4.4
+      <p>416.731 avaliações</p>
+    </div>
+  </div>
+
+  <!-- 12 HOMENS E UMA SENTENÇA -->
+  <div class="destaque">
+    <div class="poster-destaque">
+      <img src="img/12 homens e uma sentença.png" alt="12 homens">
+      <button class="play" onclick="abrirTrailer('TEN-2uTi2c0')">▶</button>
+    </div>
+
+    <div class="info">
+      <span class="categoria">THRILLER • CRIME</span>
+      <h2>12 HOMENS E UMA SENTENÇA</h2>
+      <p class="detalhes">1957 • 1h 35m • Direção: Sidney Lumet</p>
+
+      <p>Seguindo o encerramento do caso do julgamento do assassinato cometido por um adolescente, os membros do júri devem chegar a um consenso sobre qual será o veredito. Enquanto os 12 indivíduos estão fechados em uma sala para tomar uma decisão, onze deles votam pela condenação do réu, porém um deles acredita na inocência do jovem e tenta convencer os outros a mudarem seus votos, dando início a um conflito que ameaça inviabilizar o delicado processo que vai decidir o destino do acusado.</p>
+
+      <div class="botoes">
+        <a href="coment.html?filme=12homens" class="prim">Avaliar</a>
+      </div>
+    </div>
+
+    <div class="nota-box">
+      ⭐ 4.6
+      <p>282.365 avaliações</p>
+    </div>
+  </div>
+
+</section>
+
+</main>
+
+<!-- modal do trailer -->
+<div id="modal" class="modal">
+  <iframe id="video" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+</div>
+
+<!-- página do filme usada como fundo do site -->
+<footer class="footer">
+  <a href="https://www.imdb.com/title/tt0970179/" target="_blank">
+    De onde é isso?
+  </a>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,413 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: url("img/hugo.jpg") center/cover no-repeat fixed;
+  color: #fff;
+}
+
+/* fundo escuro na imagem de fundo */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle, rgba(0,0,0,0.6), rgba(0,0,0,0.95));
+  z-index: -1;
+}
+
+/* header */
+.header {
+  width: 70%;
+  margin: 20px auto;
+  padding: 17px 30px;
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: rgba(20,20,20,0.6);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(212,175,55,0.3);
+
+  position: relative;
+}
+
+/* menus à esquerda do header */
+.header .left {
+  display: flex;
+  gap: 15px;
+}
+
+/* logo centralizada */
+.header .ticket {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.header .ticket img {
+  width: 160px;
+  filter: drop-shadow(0 0 10px rgba(212,175,55,0.4));
+}
+
+/* ícones à direita */
+.header .right {
+  display: flex;
+  gap: 15px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.header .right span:hover {
+  color: #d4af37; /* muda cor ao passar mouse */
+}
+
+/* links do header */
+.header a {
+  position: relative;
+  color: #e9e9e9;
+  text-decoration: none;
+  margin-right: 15px;
+  transition: 0.2s;
+}
+
+.header a:hover {
+  color: #d4af37;
+}
+
+/* efeito underline animado nos links */
+.header a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background: #d4af37;
+  transition: 0.2s;
+}
+
+.header a:hover::after {
+  width: 100%;
+}
+
+.logo img {
+  width: 210px;
+}
+
+/* box */
+.box {
+  width: 55%;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 25px;
+
+  background: rgba(20,20,20,0.6);
+  backdrop-filter: blur(15px);
+
+  border: 1px solid rgba(212,175,55,0.2);
+  box-shadow: 0 0 40px rgba(0,0,0,0.6);
+}
+
+.box h3 {
+  text-align: center;
+  color: #d4af37;
+  letter-spacing: 3px;
+}
+
+/* cards de filmes */
+.poster {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card-film {
+  position: relative;
+  width: 160px;
+  transition: transform 0.3s, box-shadow 0.3s; /* animação */
+}
+
+a.card-film {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.card-film:hover {
+  transform: scale(1.06); /* aumenta o card ao passar o mouse */
+}
+
+.card-film:hover .info-card {
+  color: #fff; /* destaca o texto */
+}
+
+.card-film img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+.card-film:hover img {
+  filter: brightness(0.7); /* escurece a imagem ao passar mouse */
+}
+
+.info-card {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #ccc;
+}
+
+.info-card span {
+  color: #d4af37; /* destaque da categoria */
+}
+
+/* nota do card */
+.nota {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: black;
+  padding: 5px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+/* destaque recomendados */
+.destaque {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: flex-start;
+  margin-bottom: 25px;
+}
+
+.poster-destaque {
+  position: relative;
+  cursor: pointer;
+  width: 200px;
+  height: 300px;
+  overflow: hidden;
+  border-radius: 15px;
+  flex-shrink: 0;
+}
+
+.poster-destaque img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s, filter 0.3s;
+}
+
+.poster-destaque:hover img {
+  transform: scale(1.05);
+  filter: brightness(0.6); /* escurece ao passar o mouse */
+}
+
+/* botão play dos recomendados */
+.play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  transition: 0.2s;
+  background: rgba(0,0,0,0.7);
+  border: 2px solid #d4af37;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  color: white;
+  font-size: 22px;
+}
+
+/* botão play dos filmes do populares */
+.play-card {
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0,0,0,0.7);
+  border: 2px solid #d4af37;
+  color: white;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  cursor: pointer;
+  opacity: 0;
+  transition: 0.2s;
+}
+
+.card-film:hover .play-card {
+  opacity: 1;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+a:visited {
+  color: inherit;
+}
+
+a:focus,
+a:active {
+  outline: none;
+}
+
+.poster-destaque:hover .play {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1.1); /* efeito hover */
+}
+
+/* info do destaque */
+.info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.categoria {
+  color: #d4af37;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.info h2 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.detalhes {
+  color: #aaa;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.info p {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.botoes {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.prim {
+  background: #d4af37;
+  padding: 8px 12px;
+  border-radius: 10px;
+  color: black;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.prim:hover {
+  background: #f5d76e;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(212,175,55,0.5);
+}
+
+/* nota box */
+.nota-box {
+  margin-left: 15px;
+  text-align: center;
+  border: 1px solid #d4af37;
+  padding: 10px;
+  border-radius: 15px;
+  height: fit-content;
+  align-self: flex-start;
+  font-size: 12px;
+}
+
+/* modal de vídeo */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.8);
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.modal iframe {
+  width: 80%;
+  max-width: 900px;
+  height: 60%;
+  max-height: 500px;
+  border: none;
+  border-radius: 10px;
+}
+
+.footer {
+  width: 99%;
+  margin: 10px 0 10px 0;
+  display: flex;
+  justify-content: flex-end; /* direito */
+  font-size: 14px;
+  padding-right: 5px;
+}
+
+.footer a {
+  color: #d4af37;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+
+/* responsivo */
+@media (max-width: 768px) {
+  .poster {
+    justify-content: center;
+  }
+
+  .card-film img {
+    width: 120px;
+    height: 180px;
+  }
+
+  .destaque {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .poster-destaque {
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+  }
+
+  .info {
+    width: 100%;
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  .info h2, .categoria, .detalhes, .info p {
+    text-align: center;
+  }
+
+  .botoes {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+  }
+
+  .nota-box {
+    margin: 15px auto 0 auto;
+    padding: 12px;
+    align-self: center;
+  }
+}

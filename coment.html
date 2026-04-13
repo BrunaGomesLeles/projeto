@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="index.css"> <!-- CSS geral do site -->
+  <link rel="stylesheet" href="coment.css"> <!-- CSS específico da página de avaliações -->
+  <title>Avaliações</title>
+</head>
+
+<body>
+
+<header class="header">
+  <div class="left">
+    <a href="index.html">Home</a>
+  </div>
+
+  <div class="ticket">
+    <img src="img/logo-ticket.png"> <!-- logo do site -->
+  </div>
+
+  <div class="right">
+    <span>🔍︎</span>
+  </div>
+</header>
+
+<main>
+
+<section class="box">
+  <h3>AVALIAÇÕES</h3>
+
+  <div class="avaliacao-container"> <!-- container com dois cards: formulário e avaliações das pessoas -->
+
+    <!-- card esquerdo: formulário de avaliação -->
+    <div class="avaliacao-box">
+      <h4>AVALIE ESTE FILME</h4>
+      <p class="subtexto">Deixe sua opinião e ajude outros cinéfilos a descobrirem grandes filmes.</p>
+
+      <form id="form">
+        <label>Nome</label>
+        <input type="text" id="nome" placeholder="Seu nome">
+
+        <label>Comentário</label>
+        <textarea id="mensagem" placeholder="Escreva sua avaliação..."></textarea>
+
+        <label>Nota</label>
+        <div id="estrelas"> <!-- estrelas pra avaliar -->
+          <span data-value="1">★</span>
+          <span data-value="2">★</span>
+          <span data-value="3">★</span>
+          <span data-value="4">★</span>
+          <span data-value="5">★</span>
+        </div>
+
+        <button type="submit" class="prim">ENVIAR AVALIAÇÃO</button>
+      </form>
+    </div>
+
+    <!-- card direita: avaliações das pessoas -->
+    <div class="comentarios-box">
+      <h4>AVALIAÇÕES</h4>
+      <p class="subtexto">Confira o que outros acharam deste filme.</p>
+
+      <div id="lista" class="lista-avaliacoes"></div> 
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<script src="coment.js"></script>
+
+</body>
+</html>
